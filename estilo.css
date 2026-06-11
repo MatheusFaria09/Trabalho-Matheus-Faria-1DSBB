@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: #acacac;
+    font-family: Ms Trebuchet;}
+a{text-decoration: none; color: #000;} /* "text-decoration" serve para retirar o sublinhado, nesse caso.*/
+#all{
+    width: 2000px;
+    height: 80px;
+    line-height: 80px;
+    background-color: #141414;
+    border: 1px dashed #141414;
+    margin: 0px auto;
+}
+
+ul.menu{
+    text-align: center; /* centraliza na horizontal */
+}
+
+ul.menu li{
+    display: inline-block; /* centraliza na horizontal */
+    margin: 0 5px;/* define margens, "0", define superior e inferior, "5", define esquerda e direita*/
+}
+
+ul.menu li a{
+    background-color: #001aac;
+    border-radius: 6px; /*bordas arredondadas*/
+    padding: 6px 10px;/* serve para ajustar o preechimento do espaço*/
+    color: #fff;
+}
+
+ul.menu li a:hover{/* "Hover" é usado para ativar o corzinha que fica no botão quando você passa o mouse por cima*/
+    background-color: #8BBADC;
+}
+
+div.text{
+   color: #000;
+   font-family: Ms Trebuchet;
+   font-size: 30px;
+   box-align: justify;
+   float: center;
+   margin: 50px;
+   padding:50px;
+
+}
+
+h5{
+    margin: 30px;
+}
+
+.image{
+    margin: 80px 50px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
